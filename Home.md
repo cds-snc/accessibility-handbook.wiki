@@ -1,6 +1,8 @@
+## 
+***
 Welcome to the accessibility-handbook wiki!
 
-When we want to experiment with a new feature , or even fix an issue, we recommend creating a new branch on the project. The branch will initially be a duplicate of your master, now when you make changes —they’ll reflect only on your branch
+When you want to experiment with a new feature , or even fix an issue, we recommend creating a new branch on the project. The branch will initially be a duplicate of your master, now when you make changes —they’ll reflect only on your branch
 
 ## Creating a Branch
 

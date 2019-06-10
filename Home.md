@@ -43,6 +43,7 @@ A pull request is where we share our proposed project changes with our teamâ€Šâ€
 
 ### In gitHub
 - Open the Pull requests tab and click New pull request
+![create a new pull request](https://handbook-pic.s3.amazonaws.com/new-pull-request.png)
 - In the base: drop-down menu, ensure the master branch is selected
 - In the compare: drop-down menu, select the development branch you created to fix an issue
 - Click Create pull request

@@ -41,3 +41,5 @@ A pull request is where we share our proposed project changes with our team �
 - Now enter a title for your pull request, for example “Add my changes”
 - Add an accurate description of the changes you made
 - Click Create pull request!
+
+Once everyone is happy and your changes are approved— it’s time to merge your request to master by click the button "Merge and commit to master" at the bottom of your pull request page

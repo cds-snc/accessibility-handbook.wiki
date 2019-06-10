@@ -22,9 +22,14 @@ Issues are how we track the tasks, enhancements, and bugs in our projects. When 
 
 ## Assigning an Issue
 
-We need to assign issues so our team members know who’s job it is to handle the task!
+If you need to assign issues so our team members know who’s job it is to handle the task!
 
-On the right side of the screen, under the “Assignees” section, click the settings icon and select yourself
+We have provided you with 2 options to assign us an issue.
+![File an issue footer link](https://handbook-pic.s3.amazonaws.com/file-an-issue.png)
+1- from the accessibility Handbook Footer navigation, for your convenience we have provided you a link in the footer where you locate the issue in any of our pages, you can click directly on this link and it will take you to our create an issue portal in our GitHub repository 
+
+
+2- In GitHub: in the right side of the screen, under the “Assignees” section, click the settings icon and select yourself
 But for now, our focus on completing the task:
 
 - Click on the Settings tab in your repository

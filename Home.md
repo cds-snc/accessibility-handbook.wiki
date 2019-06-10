@@ -1,6 +1,4 @@
-## 
-***
-Welcome to the accessibility-handbook wiki!
+## Welcome to the accessibility-handbook wiki!
 
 When you want to experiment with a new feature , or even fix an issue, we recommend creating a new branch on the project. The branch will initially be a duplicate of your master, now when you make changes —they’ll reflect only on your branch
 
@@ -8,7 +6,7 @@ When you want to experiment with a new feature , or even fix an issue, we recomm
 
 - Open your repository and click the Code tab
 - Click Branch: master in the drop-down
-- In the field, enter a name for your branch (e.g. ‘development’)
+- In the field, enter a name for your branch (e.g. ‘accessibility-fixes’)
 - Click Create branch
 Now that you’ve created a branch, you can modify your project without changing the deployed master branch.
 
@@ -29,7 +27,7 @@ On the right side of the screen, under the “Assignees” section, click the se
 But for now, our focus on completing the task:
 
 - Click on the Settings tab in your repository
-- Scroll down to the “!!!” section
+- Scroll down to the “accessibility-fixes” section you created above
 - From the “Source” drop down, select master branch
 - Click Save
 

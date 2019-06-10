@@ -28,3 +28,16 @@ But for now, our focus on completing the task:
 - Scroll down to the “!!!” section
 - From the “Source” drop down, select master branch
 - Click Save
+
+## Opening a Pull Request
+
+A pull request is where we share our proposed project changes with our team — with the intent of revising them before applying the changes to the master branch.
+
+### In gitHub
+- Open the Pull requests tab and click New pull request
+- In the base: drop-down menu, ensure the master branch is selected
+- In the compare: drop-down menu, select the development branch you created to fix an issue
+- Click Create pull request
+- Now enter a title for your pull request, for example “Add my changes”
+- Add an accurate description of the changes you made
+- Click Create pull request!

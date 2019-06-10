@@ -43,3 +43,9 @@ A pull request is where we share our proposed project changes with our team �
 - Click Create pull request!
 
 Once everyone is happy and your changes are approved— it’s time to merge your request to master by click the button "Merge and commit to master" at the bottom of your pull request page
+
+## Merging a Pull Request
+
+- Inside of your Pull request, click Merge pull request
+- Click Confirm merge
+- Once your branch has been merged, you don’t need it anymore. You can click Delete branch

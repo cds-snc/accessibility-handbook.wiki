@@ -4,7 +4,7 @@ When you want to experiment with a new feature , or even fix an issue, we recomm
 
 ## Creating a Branch
 
-
+![Create a new branch in Github](https://handbook-pic.s3.amazonaws.com/create-branch.png)
 - Open your repository and click the Code tab
 - Click Branch: master in the drop-down
 - In the field, enter a name for your branch (e.g. ‘accessibility-fixes’)

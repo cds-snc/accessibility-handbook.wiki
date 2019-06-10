@@ -2,7 +2,7 @@ Our CDS Accessibility Handbook contains a search option that helps you navigate/
 
 This search technology is based on 18F jekyll api search plugin
 
-### 18F Jekyll search API
+### jekyll_pages_api_search Plugin
 [18F Jekyll search API](https://github.com/18F/jekyll_pages_api_search)
 
 

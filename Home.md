@@ -4,6 +4,7 @@ When you want to experiment with a new feature , or even fix an issue, we recomm
 
 ## Creating a Branch
 
+
 - Open your repository and click the Code tab
 - Click Branch: master in the drop-down
 - In the field, enter a name for your branch (e.g. ‘accessibility-fixes’)
@@ -11,6 +12,7 @@ When you want to experiment with a new feature , or even fix an issue, we recomm
 Now that you’ve created a branch, you can modify your project without changing the deployed master branch.
 
 ## Creating an Issue
+![Creating an issue ](https://handbook-pic.s3.amazonaws.com/newissue.png)
 Issues are how we track the tasks, enhancements, and bugs in our projects. When you create an issue, be sure to give a clear explanation of the task at hand. Let’s create an issue in our repository:
 
 - In your repository, select the Issues tab
